@@ -1,9 +1,9 @@
 import dotenv from 'dotenv'
-import app from "./app.js";
+import app, { server } from "./app.js";
 
 dotenv.config()
 
 const port = process.env.PORT || 5000
-app.listen(port, () => {
+server.listen(port, () => {
     console.log(`server running on htpp://localhost:${port}`)
 })
